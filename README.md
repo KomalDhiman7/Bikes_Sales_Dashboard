@@ -1,5 +1,6 @@
 
 # Customer Purchase Behavior Analysis Dashboard
+Tableau link - https://public.tableau.com/views/BikesSalesDaskboard/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 ## Overview
 This project analyzes customer data to understand factors influencing bike purchases.
@@ -15,3 +16,4 @@ This project analyzes customer data to understand factors influencing bike purch
 - Higher income customers are more likely to purchase
 - Middle age group shows highest engagement
 - Short commute distance correlates with higher purchases
+
