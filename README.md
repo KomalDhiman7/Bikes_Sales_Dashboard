@@ -6,7 +6,7 @@ Tableau link - https://public.tableau.com/views/BikesSalesDaskboard/Dashboard1?:
 This project analyzes customer data to understand factors influencing bike purchases.
 
 ## Tools Used
-- Excel (Pivot Tables, Charts, Data Cleaning)
+- Excel (Pivot Tables, Charts, Data Cleaning), Tableau
 
 ## Features
 - Interactive dashboard using slicers
